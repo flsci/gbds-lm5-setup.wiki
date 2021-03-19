@@ -1,5 +1,6 @@
-## DecisionSapce Startup Windows
+<!--Guide-2-DSG-Guide/Startup-Windows-->
 
+## DecisionSapce Startup Windows
 
 ### LM4 Startup Window
 
