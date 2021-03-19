@@ -5,10 +5,9 @@
     "category-1": "![UTIG logo](https://ig.utexas.edu/files/2015/06/logo440x80-withtagline.jpg)\n\n{{{subitems}}}\n"
   },
   "rules": {
-    "exclude": [
-      "Home.md"
-    ],
+    "exclude": [],
     "order": [
+      "Home.md",
       "LM5-Setup.md",
       "LM5-Setup:-Step-1.md",
       "LM5-Setup:-Step-2.md",

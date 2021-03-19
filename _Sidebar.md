@@ -1,5 +1,6 @@
 ![UTIG logo](https://ig.utexas.edu/files/2015/06/logo440x80-withtagline.jpg)
 
+  * [Home](./Home)
   * [LM5 Setup](./LM5-Setup)
     * [Step 1](./LM5-Setup%3A-Step-1)
     * [Step 2](./LM5-Setup%3A-Step-2)
