@@ -1,5 +1,8 @@
 <!--Guide-2-DSG-Guide/Optional-Landmark-Account-->
 
+#### [ GBDS Landmark Update 2021 ] [ Guide-2 ]
+
+
 ## Optional Landmark Account
 
 ### Register for a free Landmark User Account to use the new DecisionSpace Learning tools
@@ -37,6 +40,8 @@
 
 <hr>
 
-[ Return to : [DSG Guide](./dsg-guide.md) ]
+[ Return to : [DSG Guide][dsg-guide] ]
+
+[dsg-guide]: https://github.com/flsci/gbds-lm5-setup/wiki/DSG-Guide
 
 <br>

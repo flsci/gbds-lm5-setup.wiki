@@ -1,5 +1,8 @@
 <!--Guide-2-DSG-Guide/Startup-Windows-->
 
+#### [ GBDS Landmark Update 2021 ] [ Guide-2 ]
+
+
 ## DecisionSapce Startup Windows
 
 ### LM4 Startup Window
@@ -16,7 +19,6 @@
   <td><b>(b)&#x00A0; New Session tab</b></td>
 </tr>
 </table>
-
 
 
 > ### Lower Pane : Session Parameters + Templates
@@ -53,8 +55,11 @@
 
 <hr>
 
-[ Return to : [DSG Guide](./dsg-guide.md) ]
+[ Return to : [DSG Guide][dsg-guide] ]
 
-### &#x21B3; Next : [Import Existing Sessions](./import-lm4-sessions.md)
+### &#x21B3; Next : [Import Existing Sessions][import-sessions]
+
+[dsg-guide]: https://github.com/flsci/gbds-lm5-setup/wiki/DSG-Guide
+[import-sessions]: https://github.com/flsci/gbds-lm5-setup/wiki/DSG-Guide:-Import-Sessions
 
 <br>

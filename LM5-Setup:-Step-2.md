@@ -1,5 +1,8 @@
 <!--Guide-1-LM5-Setup/Step-2-Reset-VNC-->
 
+#### [ GBDS Landmark Update 2021 ] [ Guide-1 : Setup LM5 ]
+
+
 ## step-2:&#x00A0; Reset VNC
 
 
@@ -104,6 +107,8 @@ vncserver
 
 <hr>
 
-### &#x21B3; Start Step-3 : [Verify LM5](/step3-verify-lm5.md)
+### &#x21B3; Start Step-3 : [Verify LM5][step3]
+
+[step3]: https://github.com/flsci/gbds-lm5-setup/wiki/LM5-Setup:-Step-3
 
 <br>

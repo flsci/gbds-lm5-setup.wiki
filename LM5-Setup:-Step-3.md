@@ -1,5 +1,7 @@
 <!--Guide-1-LM5-Setup/Step-3-Verify-LM5-->
 
+#### [ GBDS Landmark Update 2021 ] [ Guide-1 : Setup LM5 ]
+
 
 ## step-3:&#x00A0; Verify LM5
 
@@ -40,7 +42,9 @@ vglrun startow
 
 <hr>
 
-### &#x21B3; Start Part-2 : [DSG Guide]()
+### &#x21B3; Start Part-2 : [DSG Guide][dsg-guide]
+
+[dsg-guide]: https://github.com/flsci/gbds-lm5-setup/wiki/DSG-Guide
 
 <br>
 
