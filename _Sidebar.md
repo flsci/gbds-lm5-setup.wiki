@@ -4,7 +4,7 @@
   * [Guide-1 : Setup LM5](https://github.com/flsci/gbds-lm5-setup/wiki/Guide-1-:-Setup-LM5)
     * [Step-1 Set LM5](https://github.com/flsci/gbds-lm5-setup/wiki/Setup-Guide%3A-Set-LM5)
     * [Step-2 Set VNC](https://github.com/flsci/gbds-lm5-setup/wiki/Setup-Guide%3A-Set-VNC)
-    * [Step-3 Verify lm5](https://github.com/flsci/gbds-lm5-setup/wiki/Setup-Guide%3A-Verify-lm5)
+    * [Step-3 Verify LM5](https://github.com/flsci/gbds-lm5-setup/wiki/Setup-Guide%3A-Verify-LM5)
   * [Guide-2 : DSG Guide](https://github.com/flsci/gbds-lm5-setup/wiki/Guide-2-:-DSG-Guide)
     * [Startup Windows](https://github.com/flsci/gbds-lm5-setup/wiki/DSG-Guide%3A-Startup-Windows)
     * [Import Sessions](https://github.com/flsci/gbds-lm5-setup/wiki/DSG-Guide%3A-Import-Sessions)
