@@ -1,6 +1,8 @@
 <!--Introduction/Environment-->
 
-# Environment
+# Introduction
+
+## Environment
 
 ### Deployed
 
@@ -16,3 +18,19 @@ Maintenance has expired for these applications, and UT ISO no longer supports th
 * DecisionSpace 10ep.0.05
 * OpenWorks 5000.10.2.0
 * Red Hat Enterprise Linux v6 (in-progress)
+
+
+## RH7 Lockscreen vs Login Page
+
+> #### Hit `enter` from the lockscreen to show the login fields:
+
+<table style="width:100%">
+<tr>
+  <td><img src="https://github.com/flsci/gbds-lm5-setup/blob/master/img/chx/rh7-lockscreen-1.png"/></td>
+  <td><img src="https://github.com/flsci/gbds-lm5-setup/blob/master/img/chx/rh7-lockscreen-2.png"/></td>
+</tr>
+<tr>
+  <td><b>rh7 Lockscreen</b></td>
+  <td><b>rh7 Login page</b></td>
+</tr>
+</table>
