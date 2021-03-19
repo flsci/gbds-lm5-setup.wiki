@@ -1,6 +1,3 @@
-#### [ GBDS Landmark Update 2021 ] [ Guide-1 : Setup LM5 ]
-
-
 ## step-1:&#x00A0; Set LM5 in your `.cshrc` file
 
 > ### Reminder:
@@ -69,3 +66,5 @@
 <hr>
 
 ### &#x21B3; Start Step-2 : [Reset VNC](/step2-set-vnc.md)
+
+<br>
