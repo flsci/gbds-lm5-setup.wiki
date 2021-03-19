@@ -21,5 +21,10 @@ This guide is `part-2` in the process for **`GBDS staff`** to update their Linux
 * [Import Existing Sessions](./import-lm4-sessions.md)
 * [Landmark User Account](./landmark-account.md)
 
-<br>
+<hr>
 
+[ Return to : [Home][home] ]
+
+[home]: https://github.com/flsci/gbds-lm5-setup/wiki
+
+<br>
