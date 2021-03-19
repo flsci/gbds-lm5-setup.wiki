@@ -95,8 +95,9 @@ Content created by the [project owner](https://github.com/flsci) uses the Creati
 
 <table>
 <tr>
-<td><b>badges</b><br >&#x2023;&#x00A0;<a href="https://forthebadge.com/">For the Badge</a><br >&#x2023;&#x00A0;<a href="https://shields.io/">Shields IO</a><br >&#x2023;&#x00A0;<a href="https://simpleicons.org/">Simple Icons</a></td>
-<td><b>images</b><br >&#x2023;&#x00A0;<a href="https://www.ffmpeg.org/">ffmpeg</a><br >&#x2023;&#x00A0;<a href="https://imagemagick.org/index.php">ImageMagick</a><br >&#x2023;&#x00A0;<a href="https://tinypng.com/">TinyPNG</a></td>
-<td><b>text</b><br >&#x2023;&#x00A0;<a href="https://graphemica.com/">Graphemica</a><br >&#x2023;&#x00A0;<a href="https://macdown.uranusjr.com/">MacDown</a><br >&#x2023;&#x00A0;<a href="https://www.sublimetext.com/">SublimeText</a></td>
+  <td><b>badges</b><br >&#x2023;&#x00A0;<a href="https://forthebadge.com/">For the Badge</a><br >&#x2023;&#x00A0;<a href="https://shields.io/">Shields IO</a><br >&#x2023;&#x00A0;<a href="https://simpleicons.org/">Simple Icons</a></td>
+  <td><b>images</b><br >&#x2023;&#x00A0;<a href="https://www.ffmpeg.org/">ffmpeg</a><br >&#x2023;&#x00A0;<a href="https://imagemagick.org/index.php">ImageMagick</a><br >&#x2023;&#x00A0;<a href="https://tinypng.com/">TinyPNG</a></td>
+  <td><b>text</b><br >&#x2023;&#x00A0;<a href="https://graphemica.com/">Graphemica</a><br >&#x2023;&#x00A0;<a href="https://macdown.uranusjr.com/">MacDown</a><br >&#x2023;&#x00A0;<a href="https://www.sublimetext.com/">SublimeText</a></td>
+  <td><b>wiki page</b><br >&#x2023;&#x00A0;<a href="https://www.npmjs.com/package/github-wiki-sidebar">github-wiki-sidebar</a><br >&#x00A0;<br >&#x00A0;</td>
 </tr>
 </table>
