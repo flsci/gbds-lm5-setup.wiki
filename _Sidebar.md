@@ -3,7 +3,7 @@
   * [Home](https://github.com/flsci/gbds-lm5-setup/wiki)
     * [About](https://github.com/flsci/gbds-lm5-setup/wiki/Home%3A-About)
     * [Linux rh7](https://github.com/flsci/gbds-lm5-setup/wiki/Home%3A-Linux-rh7)
-  * [Setup Guide](https://github.com/flsci/gbds-lm5-setup/wiki/Setup-Guide)
+  * [Guide-1 : Setup LM5](https://github.com/flsci/gbds-lm5-setup/wiki/Setup-LM5)
     * [Step-1 Set lm5](https://github.com/flsci/gbds-lm5-setup/wiki/Setup-Guide%3A-Set-lm5)
     * [Step-2 Set VNC](https://github.com/flsci/gbds-lm5-setup/wiki/Setup-Guide%3A-Set-VNC)
     * [Step-3 Verify lm5](https://github.com/flsci/gbds-lm5-setup/wiki/Setup-Guide%3A-Verify-lm5)
