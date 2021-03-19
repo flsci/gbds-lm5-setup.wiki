@@ -6,10 +6,13 @@ The **`gbds-lm5-setup`** wiki is a step-by-step guide for **GBDS staff** to upda
 
 The pages are interactive, so links, images, and gifs are clickable. Note that some links navigate to pages in the guide & some navigate to external websites. Use the links listed in the sidebar on the right to navigate through the material. Click an image or gif to open the full-sized version in a new window or tab.
 
-#### Please read the **`Setup Guide`** instructions before starting the update process.
+Please read the **`Guide-1`** instructions before starting the update process.
 
-> #### &#x2217;&#x2217;&#x2217; Don't do the `Setup Guide` alone.
-> &emsp;&#x2192; To avoid data-loss, all GBDS users need to complete this step at the same time.
+<br>
+
+> ### Reminder:
+> #### &#x2217;&#x2217;&#x2217; Don't start **`Guide-2`** until **`Guide-1`** is complete, and LM5 is verified
+> &emsp;&#x2192; To avoid data-loss, all GBDS users need to complete **`Guide-1`** before anyone can use **`LM5`**
 
 <br>
 
