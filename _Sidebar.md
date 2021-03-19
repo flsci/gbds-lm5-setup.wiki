@@ -2,11 +2,11 @@
 
   * [Home](https://github.com/flsci/gbds-lm5-setup/wiki)
   * [Guide-1 : Setup LM5](https://github.com/flsci/gbds-lm5-setup/wiki/Guide-1-:-Setup-LM5)
-    * [Step-1 Set lm5](https://github.com/flsci/gbds-lm5-setup/wiki/Setup-Guide%3A-Set-lm5)
+    * [Step-1 Set LM5](https://github.com/flsci/gbds-lm5-setup/wiki/Setup-Guide%3A-Set-LM5)
     * [Step-2 Set VNC](https://github.com/flsci/gbds-lm5-setup/wiki/Setup-Guide%3A-Set-VNC)
     * [Step-3 Verify lm5](https://github.com/flsci/gbds-lm5-setup/wiki/Setup-Guide%3A-Verify-lm5)
   * [Guide-2 : DSG Guide](https://github.com/flsci/gbds-lm5-setup/wiki/Guide-2-:-DSG-Guide)
-    * [Startup Window](https://github.com/flsci/gbds-lm5-setup/wiki/DSG-Guide%3A-Startup-Window)
+    * [Startup Windows](https://github.com/flsci/gbds-lm5-setup/wiki/DSG-Guide%3A-Startup-Windows)
     * [Import Sessions](https://github.com/flsci/gbds-lm5-setup/wiki/DSG-Guide%3A-Import-Sessions)
     * [Optional Landmark Account](https://github.com/flsci/gbds-lm5-setup/wiki/DSG-Guide%3A-Optional-Landmark-Account)
   * [SSH Workflows](https://github.com/flsci/gbds-lm5-setup/wiki/SSH-Workflows)
