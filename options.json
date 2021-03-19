@@ -1,0 +1,29 @@
+{
+  "menu": {
+    "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
+    "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
+    "category-1": "![UTIG logo](https://ig.utexas.edu/files/2015/06/logo440x80-withtagline.jpg)\n\n{{{subitems}}}\n"
+  },
+  "rules": {
+    "exclude": [
+      "Home.md"
+    ],
+    "order": [
+      "LM5-Setup.md",
+      "LM5-Setup:-Step-1.md",
+      "LM5-Setup:-Step-2.md",
+      "LM5-Setup:-Step-3.md",
+      "DSG-Guide.md",
+      "DSG-Guide:-Startup-Windows.md",
+      "DSG-Guide:-Import-Sessions.md",
+      "DSG-Guide:-Optional-Landmark-Account.md",
+      "Appendix:-Linux-rh7.md",
+      "Appendix:-SSH-Errors.md"
+    ]
+  },
+  "separator": ":",
+  "linkTemplate": "./%s",
+  "menuFile": "_Sidebar.md",
+  "multilang": false,
+  "menuOnly": true
+}
