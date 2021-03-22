@@ -16,17 +16,20 @@ This guide is `part-2` in the process for **`GBDS staff`** to update their Linux
 
 ### DSG Guide:
 
+* [Landmark User Account][landmark-account]
 * [LM4 vs LM5 Startup Windows][startup-windows]
 * [Import Existing Sessions][import-sessions]
-* [Landmark User Account][landmark-account]
+* [GIS Layers][gis-layers]
+
 
 <hr>
 
 [ Return to : [Home][home] ]
 
 [home]: https://github.com/flsci/gbds-lm5-setup/wiki
+[landmark-account]: https://github.com/flsci/gbds-lm5-setup/wiki/DSG-Guide:-Optional-Landmark-Account
 [startup-windows]: https://github.com/flsci/gbds-lm5-setup/wiki/DSG-Guide:-Startup-Windows
 [import-sessions]: https://github.com/flsci/gbds-lm5-setup/wiki/DSG-Guide:-Import-Sessions
-[landmark-account]: https://github.com/flsci/gbds-lm5-setup/wiki/DSG-Guide:-Optional-Landmark-Account
+[gis-layers]: https://github.com/flsci/gbds-lm5-setup/wiki/DSG-Guide:-GIS-Layers
 
 <br>

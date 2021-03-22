@@ -40,8 +40,12 @@
 
 <hr>
 
-[ Return to : [DSG Guide][dsg-guide] ]
+[ Return to : [DSG Guide][dsg-guide] &#x00A0;&#x00B7;&#x00A0; [Home][home] ]
+
+### &#x21B3; Next : [LM4 vs LM5 Startup Windows][startup-windows]
 
 [dsg-guide]: https://github.com/flsci/gbds-lm5-setup/wiki/DSG-Guide
+[home]: https://github.com/flsci/gbds-lm5-setup/wiki
+[startup-windows]: https://github.com/flsci/gbds-lm5-setup/wiki/DSG-Guide:-Startup-Windows
 
 <br>

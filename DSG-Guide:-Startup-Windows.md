@@ -55,11 +55,12 @@
 
 <hr>
 
-[ Return to : [DSG Guide][dsg-guide] ]
+[ Return to : [DSG Guide][dsg-guide] &#x00A0;&#x00B7;&#x00A0; [Home][home] ]
 
 ### &#x21B3; Next : [Import Existing Sessions][import-sessions]
 
 [dsg-guide]: https://github.com/flsci/gbds-lm5-setup/wiki/DSG-Guide
+[home]: https://github.com/flsci/gbds-lm5-setup/wiki
 [import-sessions]: https://github.com/flsci/gbds-lm5-setup/wiki/DSG-Guide:-Import-Sessions
 
 <br>
