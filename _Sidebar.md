@@ -6,10 +6,10 @@
     * [Step 2](./LM5-Setup%3A-Step-2)
     * [Step 3](./LM5-Setup%3A-Step-3)
   * [DSG Guide](./DSG-Guide)
-    * [Optional Landmark Account](./DSG-Guide%3A-Optional-Landmark-Account)
     * [Startup Windows](./DSG-Guide%3A-Startup-Windows)
     * [Import Sessions](./DSG-Guide%3A-Import-Sessions)
     * [GIS Layers](./DSG-Guide%3A-GIS-Layers)
+    * [Landmark Account](./DSG-Guide%3A-Landmark-Account)
   * Appendix
     * [Linux rh7](./Appendix%3A-Linux-rh7)
     * [SSH Errors](./Appendix%3A-SSH-Errors)
