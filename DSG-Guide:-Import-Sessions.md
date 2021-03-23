@@ -10,12 +10,13 @@
 
 <img src="https://github.com/flsci/gbds-lm5-setup/blob/master/img/guide2/startup-window/startup-ep4-1.png" width="60%" />
 
+<br>
 
 ### 2.&#x00A0; Navigate to your LM4 sessions > press `ok`
 
 <table>
 <tr>
-  <td align="center"><img src="https://github.com/flsci/gbds-lm5-setup/blob/master/img/guide2/import-sessions-1.png" width="80%"/></td>
+  <td align="center"><img src="https://github.com/flsci/gbds-lm5-setup/blob/master/img/guide2/import-sessions-1.png" width="90%"/></td>
   <td>
     <blockquote>
     <h4>Both LM4 and LM5 sessions are saved to the <code>/Landmark/DecisionSpace/</code> directory in your "home" folder :<br>
@@ -33,12 +34,13 @@
 </tr>
 </table>
 
+<br>
 
 ### 3.&#x00A0; Select session(s) to import > press `Import`
 
 <table>
 <tr>
-  <td align="center"><img src="https://github.com/flsci/gbds-lm5-setup/blob/master/img/guide2/import-sessions-2.png" width="70%"/></td>
+  <td align="center"><img src="https://github.com/flsci/gbds-lm5-setup/blob/master/img/guide2/import-sessions-2.png" width="90%"/></td>
   <td>
     <blockquote>
     <h4>Note : Click the checkbox left of the session name to select it
