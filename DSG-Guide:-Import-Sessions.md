@@ -6,13 +6,13 @@
 ## Import Existing lm4 Sessions
 
 
-### 1.&#x00A0; Select `Import Session` from the Startup window :
+### 1.&#x00A0; Select `Import Session` from the startup window :
 
 <img src="https://github.com/flsci/gbds-lm5-setup/blob/master/img/guide2/startup-window/startup-ep4-1.png" width="60%" />
 
 <br>
 
-### 2.&#x00A0; Navigate to your LM4 sessions > press `ok`
+### 2.&#x00A0; Navigate to your LM4 sessions &#x00A0; > &#x00A0; press `ok`
 
 <table>
 <tr>
@@ -36,7 +36,7 @@
 
 <br>
 
-### 3.&#x00A0; Select session(s) to import > press `Import`
+### 3.&#x00A0; Select session(s) to import &#x00A0; > &#x00A0; press `Import`
 
 <table>
 <tr>
