@@ -4,8 +4,7 @@
 
 <br>
 
-# GIS Data
-
+### Contents
 
 * [Layer Properties](#layer-props)
 * [GIS Data Sources](#data-sources)
