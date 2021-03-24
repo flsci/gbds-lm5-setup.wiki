@@ -1,27 +1,24 @@
 <!--Guide-1-LM5-Setup/Step-2-Reset-VNC-->
 
-#### [ GBDS Landmark Update 2021 ] [ Guide-1 : Setup LM5 ]
+# step-2:&#x00A0; Reset VNC
 
 
-## step-2:&#x00A0; Reset VNC
+#### 2.0&#x00A0; Open `Terminal` or `Command-Prompt` from your home computer
 
-
-### 2.0&#x00A0; Open `Terminal` or `Command-Prompt` from your home computer
-
-### 2.1&#x00A0; Connect to the UTIG remote server using `ssh`:
+#### 2.1&#x00A0; Connect to the UTIG remote server using `ssh`:
  
 ```bash
 ssh <your-user-name>@ig-<computer-name>.ig.utexas.edu
 
 ```
 
-### 2.2&#x00A0; Enter your unix account password (not eid pw)
+#### 2.2&#x00A0; Enter your unix account password (not eid pw)
 
 > * The password field stays blank when you type
 > * Press `enter` when done
 > * Sometimes takes 20–30 sec to process after password-entry
 
-### 2.3&#x00A0; List your acitve `vncserver` sessions:
+#### 2.3&#x00A0; List your acitve `vncserver` sessions:
 
 ```bash
 vncserver -list
@@ -39,7 +36,7 @@ X DISPLAY #  PROCESS ID
 
 ```
 
-### 2.4&#x00A0; Kill `vncserver` sessions:
+#### 2.4&#x00A0; Kill `vncserver` sessions:
 
 > * Repeat as needed to kill all sessions
 > * Use the display number(s) from previous step (2.3) &nbsp;&#x2192;&nbsp; including the `:`
@@ -50,7 +47,7 @@ vncserver -kill :<display-number>
 
 ```
 
-### 2.5&#x00A0; Close UTIG server connection : `press ctrl d`
+#### 2.5&#x00A0; Close UTIG server connection : `press ctrl d`
 
 > * Or type `logout` and press `enter`
 > * Then type `exit` to close the terminal session
@@ -75,21 +72,21 @@ Connection to ig-123456.ig.utexas.edu closed.
 
 <br>
 
-### 2.6&#x00A0; Open new terminal window & Connect to UTIG server:
+#### 2.6&#x00A0; Open new terminal window & Connect to UTIG server:
 
 ```bash
 ssh <your-user-name>@ig-<computer-name>.ig.utexas.edu
 
 ```
 
-### 2.7&#x00A0; Start the VNC server:
+#### 2.7&#x00A0; Start the VNC server:
 
 ```bash
 vncserver
 
 ```
 
-### 2.8&#x00A0; Close UTIG server connection : `press ctrl d`
+#### 2.8&#x00A0; Close UTIG server connection : `press ctrl d`
 
 > * Or type `logout` and press `enter`
 > * Then type `exit` to close the terminal window
@@ -103,12 +100,15 @@ vncserver
 </details>
 </blockquote>
 
-<br>
+<!-- ---------------------------------------------------------------------- -->
+<br><hr>
 
-<hr>
+[LM5 Setup][lm5-setup] &#x00A0;&#x2022;&#x00A0; [Home][home]
 
-### &#x21B3; Start Step-3 : [Verify LM5][step3]
+#### &#x21B3; Start Step-3 : [Verify LM5][step3]
 
+[lm5-setup]: https://github.com/flsci/gbds-lm5-setup/wiki/LM5-Setup
+[home]: https://github.com/flsci/gbds-lm5-setup/wiki
 [step3]: https://github.com/flsci/gbds-lm5-setup/wiki/LM5-Setup:-Step-3
 
 <br>

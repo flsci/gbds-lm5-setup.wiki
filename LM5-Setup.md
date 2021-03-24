@@ -18,9 +18,10 @@ The **`Guide-1`** instructions are `part-1` of the process for **`GBDS staff`** 
 * [Step-2 : Reset VNC][step2]
 * [Step-3 : Verify LM5][step3]
 
-<hr>
+<!-- ---------------------------------------------------------------------- -->
+<br><hr>
 
-[ Return to : [Home][home] ]
+[Home][home]
 
 [home]: https://github.com/flsci/gbds-lm5-setup/wiki
 [step1]: https://github.com/flsci/gbds-lm5-setup/wiki/LM5-Setup:-Step-1

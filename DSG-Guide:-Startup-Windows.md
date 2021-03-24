@@ -52,11 +52,12 @@
 </tr>
 </table>
 
-<hr>
+<!-- ---------------------------------------------------------------------- -->
+<br><hr>
 
-[ Return to : [DSG Guide][dsg-guide] &#x00A0;&#x00B7;&#x00A0; [Home][home] ]
+[DSG Guide][dsg-guide] &#x00A0;&#x2022;&#x00A0; [Home][home]
 
-### &#x21B3; Next : [Import Existing Sessions][import-sessions]
+#### &#x21B3; Next : [Import Existing Sessions][import-sessions]
 
 [dsg-guide]: https://github.com/flsci/gbds-lm5-setup/wiki/DSG-Guide
 [home]: https://github.com/flsci/gbds-lm5-setup/wiki

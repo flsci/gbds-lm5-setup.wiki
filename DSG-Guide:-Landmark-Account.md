@@ -1,7 +1,6 @@
 <!--Guide-2-DSG-Guide/Optional-Landmark-Account-->
 
-#### [ GBDS Landmark Update 2021 ] [ Guide-2 ]
-
+<br>
 
 ## Optional Landmark Account
 
@@ -38,11 +37,12 @@
 
 <img src="https://github.com/flsci/gbds-lm5-setup/blob/master/img/guide2/register/account-5-library.png" />
 
-<hr>
+<!-- ---------------------------------------------------------------------- -->
+<br><hr>
 
-[ Return to : [DSG Guide][dsg-guide] &#x00A0;&#x00B7;&#x00A0; [Home][home] ]
+[DSG Guide][dsg-guide] &#x00A0;&#x2022;&#x00A0; [Home][home]
 
-### &#x21B3; Next : [LM4 vs LM5 Startup Windows][startup-windows]
+#### &#x21B3; Next : [LM4 vs LM5 Startup Windows][startup-windows]
 
 [dsg-guide]: https://github.com/flsci/gbds-lm5-setup/wiki/DSG-Guide
 [home]: https://github.com/flsci/gbds-lm5-setup/wiki

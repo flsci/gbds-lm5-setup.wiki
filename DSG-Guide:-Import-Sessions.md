@@ -54,11 +54,12 @@
 
 <br>
 
-<hr>
+<!-- ---------------------------------------------------------------------- -->
+<br><hr>
 
-[ Return to :&#x00A0; [DSG Guide][dsg-guide] &#x00A0;&#x2022;&#x00A0; [Home][home] ]
+[DSG Guide][dsg-guide] &#x00A0;&#x2022;&#x00A0; [Home][home]
 
-### &#x21B3; Next : [GIS Layers][gis-layers]
+#### &#x21B3; Next : [GIS Layers][gis-layers]
 
 [dsg-guide]: https://github.com/flsci/gbds-lm5-setup/wiki/DSG-Guide
 [home]: https://github.com/flsci/gbds-lm5-setup/wiki

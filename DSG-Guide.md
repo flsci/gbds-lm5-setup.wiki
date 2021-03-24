@@ -24,7 +24,7 @@ This guide is `part-2` in the process for **`GBDS staff`** to update their Linux
 
 <hr>
 
-[ Return to : [Home][home] ]
+[Home][home]
 
 [home]: https://github.com/flsci/gbds-lm5-setup/wiki
 [landmark-account]: https://github.com/flsci/gbds-lm5-setup/wiki/DSG-Guide:-Landmark-Account

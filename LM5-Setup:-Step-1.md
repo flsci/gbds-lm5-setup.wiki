@@ -1,22 +1,19 @@
 <!--Guide-1-LM5-Setup/Step-1-Set-LM5-->
 
-#### [ GBDS Landmark Update 2021 ] [ Guide-1 : Setup LM5 ]
-
-
-## step-1:&#x00A0; Set LM5 in your `.cshrc` file
+# step-1:&#x00A0; Set LM5 in your `.cshrc` file
 
 > ### Reminder:
 > &#x2217;&#x2217;&#x2217; Don't do `Step-1` alone<br>
 > &emsp;&#x2192; To avoid data-loss, all GBDS users need to complete this step at the same time
 
 
-### 1.0&#x00A0; Connect to the VPN and authenticate using Cisco AnyConnect & the DUO app
+#### 1.0&#x00A0; Connect to the VPN and authenticate using Cisco AnyConnect & the DUO app
 
-### 1.1&#x00A0; Log into a Linux workstation
+#### 1.1&#x00A0; Log into a Linux workstation
 
-### 1.2&#x00A0; Open your `Home` folder
+#### 1.2&#x00A0; Open your `Home` folder
 
-### 1.3&#x00A0; Set file browser to show hidden files : `press ctrl h`
+#### 1.3&#x00A0; Set file browser to show hidden files : `press ctrl h`
 
 
 <table style="width:100%">
@@ -32,7 +29,7 @@
 
 <br>
 
-### 1.4&#x00A0; RIght-click `.cshrc` & open with a text-editor (gedit, emacs, etc)
+#### 1.4&#x00A0; RIght-click `.cshrc` & open with a text-editor (gedit, emacs, etc)
 
 <table style="width:100%">
 <tr>
@@ -45,7 +42,7 @@
 
 <br>
 
-### 1.5&#x00A0; Edit `.cshrc` as follows:
+#### 1.5&#x00A0; Edit `.cshrc` as follows:
 
 > * change <code>&#x2003; set LANDMARK4</code> to <code># set LANDMARK4</code>
 > * change <code># set LANDMARK5</code> to <code>&#x2003; set LANDMARK5</code>
@@ -64,14 +61,19 @@
 
 <br>
 
-### 1.6&#x00A0; `ctrl h` again to re-hide hidden files
+#### 1.6&#x00A0; `ctrl h` again to re-hide hidden files
 
-### 1.7&#x00A0; Quit TurboVNC or other VNC viewer
+#### 1.7&#x00A0; Quit TurboVNC or other VNC viewer
 
-<hr>
+<!-- ---------------------------------------------------------------------- -->
+<br><hr>
 
-### &#x21B3; Start Step-2 : [Reset VNC][step2]
+[LM5 Setup][lm5-setup] &#x00A0;&#x2022;&#x00A0; [Home][home]
 
+#### &#x21B3; Start Step-2 : [Reset VNC][step2]
+
+[lm5-setup]: https://github.com/flsci/gbds-lm5-setup/wiki/LM5-Setup
+[home]: https://github.com/flsci/gbds-lm5-setup/wiki
 [step2]: https://github.com/flsci/gbds-lm5-setup/wiki/LM5-Setup:-Step-2
 
 <br>
