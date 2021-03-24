@@ -11,6 +11,7 @@
 
 <!-- ---------------------------------------------------------------------- -->
 <hr>
+
 <a name="layer-props"></a>
 # Layer Properties
 
@@ -20,14 +21,14 @@
 
 <table style="width:100%">
 <tr>
-  <td>
-  <ol>
-  <li>go to the Inventory pane</li>
-  <li><code>Right-click</code> the layer name</li>
-  <li>Select <code>Layer Properties</code></li>
-  </ol>
-  </td>
-  <td><img src="https://github.com/flsci/gbds-lm5-setup/blob/master/img/guide2/gis-data/layer-props-1.png" width="50%"/></td>
+    <td align="left" width="300px">
+    <ol><li>Go to the Inventory pane</li>
+        <li>Right-click the layer name</li>
+        <li>Select <code><b>Layer Properties</b></code></li>
+    </ol>
+    </td>
+    <td><img src="https://github.com/flsci/gbds-lm5-setup/blob/master/img/guide2/gis-data/layer-props-1.png"/>
+    </td>
 </tr>
 </table>
 
@@ -142,28 +143,33 @@
 <img src="https://github.com/flsci/gbds-lm5-setup/blob/master/img/guide2/gis-data/add-data-sources-3.png" width="50%"/>
 
 <br>
-<br>
 
-#### 5.&#x00A0; Select tab in `Web URL Services` popup &#x00A0; > &#x00A0; `New`:
+#### 5.&#x00A0; Select tab in `Web URL Services` popup &#x00A0; > &#x00A0; `New`
 
 &#x2003; &#x21B3; opens `Create Web URL Service` popup
 
-> **&#x2003; 5.1&#x00A0; enter `Name` and `URL` &#x00A0; > &#x00A0; press `OK`**
+<table style="width:100%">
+<tr>
+    <td align="left" width="500px">
+    <ol type="a">
+        <li>enter <code><b>Name</b></code> and <code><b>URL</b></code> &#x00A0; > &#x00A0; <code><b>OK</b></code></li>
+        <li>select the new link in the <code><b>Map Services Content</b></code> pane</li>
+        <li><code><b>Add to Preference</b></code> &#x00A0; > &#x00A0; <code><b>Close</b></code></li>
+    </ol>    
+    </td>
+    <td><img src="https://github.com/flsci/gbds-lm5-setup/blob/master/img/guide2/gis-data/add-data-sources-4.png"/>
+    </td>
+</tr>
+</table>
 
-> **&#x2003; 5.2&#x00A0; select the new link in the `map services content` pane**
-
-> **&#x2003; 5.3&#x00A0; `Add to Preference` &#x00A0; > &#x00A0; `Close`**
-
-<br>
-
-<img src="https://github.com/flsci/gbds-lm5-setup/blob/master/img/guide2/gis-data/add-data-sources-4.png" width="40%"/>
-
+<!-- ---------------------------------------------------------------------- -->
 <br>
 
 #### 6.&#x00A0; Select `OK` in `Preferences` window
 
 &#x2003; &#x2192; the new connection now appears in the `Available Data` pane of the `Add Data` window 
 
+<!-- ---------------------------------------------------------------------- -->
 <br><hr>
 
 [DSG Guide][dsg-guide] &#x00A0;&#x2022;&#x00A0; [Home][home]
