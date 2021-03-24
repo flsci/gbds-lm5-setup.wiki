@@ -1,11 +1,10 @@
 <!--Guide-2-DSG-Guide/Startup-Windows-->
 
-#### [ GBDS Landmark Update 2021 ] [ Guide-2 ]
-
-
 ## DecisionSapce Startup Windows
 
-### LM4 Startup Window
+<br>
+
+## LM4 Startup Window
 
 > ### Upper Pane : Existing + New Sessions
 
@@ -36,7 +35,7 @@
 
 <br>
 
-### LM5 Startup Windows
+## LM5 Startup Windows
 
 > * Single window
 > * Tabs replaced by (4) buttons on left side of window (Fig. 3a)
