@@ -1,9 +1,5 @@
 <!--Guide-2-DSG-Guide/GIS-Layers-->
 
-#### [ GBDS Landmark Update 2021 ] [ Guide-2 ]
-
-<br>
-
 ### Contents
 
 * [Layer Properties](#layer-props)
@@ -12,64 +8,59 @@
   * [File System](#file-systems)
   * [GIS Servers](#servers)
 
-<br>
-
 <a name="layer-props"></a>
-## Layer Properties
+<hr>
 
-> #### Edit Layer Symbology + Labels:
-> * Go to the Inventory pane
-> * `Right-click` the layer name
-> * Select `Layer Properties` 
+### Layer Properties
 
-
-<table>
-<tr>
-  <td><img src="https://github.com/flsci/gbds-lm5-setup/blob/master/img/guide2/gis-data/layer-props-1.png" /></td>
-  <td><img src="https://github.com/flsci/gbds-lm5-setup/blob/master/img/guide2/gis-data/layer-props-2.png" /></td>
-</tr>
-  <td><b>Figure 1:&#x00A0; (a)&#x00A0; Finding the Layer Properties window</b></td>
-  <td><b>(b)&#x00A0; Layer Properties window</b></td>
-</table>
+#### Edit Layer Symbology + Labels:
+* Go to the Inventory pane
+* `Right-click` the layer name
+* Select `Layer Properties`
 
 <br>
 
-<!--
-### GIS Data Sources
-
-> ### 1.&#x00A0; GIS File System
-
-(wip)
+> **&#x00A0; Finding the Layer Properties window:**<br>
+<img src="https://github.com/flsci/gbds-lm5-setup/blob/master/img/guide2/gis-data/layer-props-1.png" width="50%"/>
 
 <br>
--->
+<br>
+
+> **&#x00A0; Layer Properties window:**<br>
+<img src="https://github.com/flsci/gbds-lm5-setup/blob/master/img/guide2/gis-data/layer-props-2.png" width="40%"/>
+
+<br>
 
 <a name="data-sources"></a>
-## GIS Data Sources
+<hr>
+
+### GIS Data Sources
 
 ##### [ [Database Connections](#databases) &#x00A0;&#x2022;&#x00A0; [File System](#file-systems) &#x00A0;&#x2022;&#x00A0; [GIS Servers](#servers) ]
 
 <br>
 
 <a name="databases"></a>
-### Database Connections
+> ### Database Connections
 
-> This feature has not been set up yet, but is in-progress.
+This feature has not been set up yet, but is in-progress.
 
 <br>
 
 <a name="file-systems"></a>
-### File Systems
+> ### File Systems
 
-> This is currently where you can find shapefiles and images from the `lm4` database.
+This is currently where you can find shapefiles and images from the `lm4` database.
 
 <br>
 
 <a name="servers"></a>
-### GIS Servers
+<hr>
 
-> * **DSG now supports web-based GIS servers, including Web Map Services (WMS) and ArcGIS servers like the ArcGIS Living Atlas.**
-> * **Connect to GIS web servers to access high-quality datasets, layers, and basemaps from a remote host,<br >&#x2192; like Esri's Living Atlas World Imagery basemap & Light Grey basemap :**
+> ### GIS Servers
+
+* **DSG now supports web-based GIS servers, including Web Map Services (WMS) and ArcGIS servers like the ArcGIS Living Atlas.**
+* **Connect to GIS web servers to access high-quality datasets, layers, and basemaps from a remote host,<br >&#x2192; like Esri's Living Atlas World Imagery basemap & Light Grey basemap :**
 
 <table>
 <tr>
@@ -84,47 +75,51 @@
 
 <br>
 
-#### – Getting Connected –
+> ### Getting Connected
 
 #### 1.&#x00A0; Start DSG &#x00A0; > &#x00A0; Open a new or existing session  
 
-#### 2.&#x00A0; From `Inventory` or the `Quick Access toolbar` : click ![add-data-icon][add-data-icon] to add session data
+#### 2.&#x00A0; From `Inventory` or the `Quick Access toolbar` : click &#x00A0; ![add-data-icon][add-data-icon] &#x00A0; to add session data
 
 [add-data-icon]: https://github.com/flsci/gbds-lm5-setup/blob/master/img/ow/plus-16.png
 
 #### 3.&#x00A0; Click the `Add Data Sources...` button in the lower left corner of the `Add Data` window
 
-> &#x2003;&#x21B3; opens <code>Preferences</code> window
+&#x2003;&#x21B3; opens `Preferences` window<br>
 
 #### 4.&#x00A0; Select `GIS Servers` in left panel &#x00A0; > &#x00A0; `Add Services`
 
-<img src="https://github.com/flsci/gbds-lm5-setup/blob/master/img/guide2/gis-data/add-data-sources-3.png" />
+<img src="https://github.com/flsci/gbds-lm5-setup/blob/master/img/guide2/gis-data/add-data-sources-3.png" width="50%"/>
+
+<br>
+<br>
 
 #### 5.&#x00A0; Select tab in `Web URL Services` popup &#x00A0; > &#x00A0; `New`:
- 
-<table width="100%">
-<tr>
-  <td><img src="https://github.com/flsci/gbds-lm5-setup/blob/master/img/guide2/gis-data/add-data-sources-4.png" /></td>
-  <td>
-    <blockquote>
-    <h4><code>New</code><br ><sup>&#x2003; &#x21B3; opens <code>Create Web URL Service</code> popup</sup>
-    <br>&#x00A0;5.1&#x00A0; enter <code>Name</code> and <code>URL</code> &#x00A0; > &#x00A0; press <code>OK</code>
-    <br>&#x00A0;5.2&#x00A0; select the new link in the <code>map services content</code> pane
-    <br>&#x00A0;5.3&#x00A0; <code>Add to Preference</code> &#x00A0; > &#x00A0; <code>Close</code></h4>
-    </blockquote>
-  </td>
-</tr>
-</table>
 
+&#x2003; &#x21B3; opens `Create Web URL Service` popup
+
+<br>
+
+**&#x2003; 5.1&#x00A0; enter `Name` and `URL` &#x00A0; > &#x00A0; press `OK`**
+
+**&#x2003; 5.2&#x00A0; select the new link in the `map services content` pane**
+
+**&#x2003; 5.3&#x00A0; `Add to Preference` &#x00A0; > &#x00A0; `Close`**
+
+<br>
+
+<img src="https://github.com/flsci/gbds-lm5-setup/blob/master/img/guide2/gis-data/add-data-sources-4.png" width="40%"/>
+
+<br>
 <br>
 
 #### 6.&#x00A0; Select `OK` in `Preferences` window
 
-> &#x2003;&#x21B3; the new connection now appears in the `Available Data` pane of the `Add Data` window 
+&#x2003; &#x2192; the new connection now appears in the `Available Data` pane of the `Add Data` window 
 
 <br>
 
-#### Starter list of servers<br ><sub>&#x21B3;Right-click links to open or copy</sub>
+### Starter list of servers<br ><sub>&#x21B3;Right-click links to open or copy</sub>
 
 <table>
 <tr>
