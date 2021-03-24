@@ -75,6 +75,47 @@ This is currently where you can find shapefiles and images from the `lm4` databa
 
 <br>
 
+### Starter list of servers<br ><sub>&#x21B3;Right-click links to open or copy</sub>
+
+<table>
+<tr>
+  <td>
+    <b>ESRI ArcGIS Living Atlas of the World</b>
+    <br><a href="https://livingatlas.arcgis.com/en/home/">home</a> &#x00A0;&#x2022;&#x00A0; <a href="https://livingatlas.arcgis.com/en/browse/#d=2">browse</a>
+    <br>&#x00A0;
+  </td>
+  <td>
+    &#x2022;&#x00A0; <a href="https://ut-austin.maps.arcgis.com/home/item.html?id=ed712cb1db3e4bae9e85329040fb9a49">World Light Grey reference</a>
+    <br>&#x2022;&#x00A0; <a href="https://ut-austin.maps.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9">World Imagery basemap</a>
+    <br>&#x2022;&#x00A0; <a href="https://ut-austin.maps.arcgis.com/home/item.html?id=7dc6cea0b1764a1f9af2e679f642f0f5">World Topographic basemap</a>
+  </td>
+  <td>
+    <a href="https://services.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer">[ Server URL ]</a>
+    <br><a href="https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer">[ Server URL ]</a>
+    <br><a href="https://basemaps.arcgis.com/arcgis/rest/services/World_Basemap_v2/VectorTileServer">[ Server URL ]</a>
+  </td>
+</tr>
+<tr>
+  <td>
+    <b>National Archive of Marine Seismic Surveys &#x2003;&#x2003;</b>
+    <br><a href="https://walrus.wr.usgs.gov/namss/">home</a> &#x00A0;&#x2022;&#x00A0; <a href="https://walrus.wr.usgs.gov/namss/search/">browse</a>
+    <br>&#x00A0;
+  </td>
+  <td>
+    &#x2022;&#x00A0; <a href="https://walrus.wr.usgs.gov/namss/web-services/">NAMSS web map service</a>
+    <br>&#x00A0;
+    <br>&#x00A0;
+  </td>
+  <td>
+    <a href="https://walrus.wr.usgs.gov/namss/wms?request=GetCapabilities&service=WMS&version=1.1.1">[ Server URL ]</a>
+    <br>&#x00A0;
+    <br>&#x00A0;
+  </td>
+</tr>
+</table>
+
+<br>
+
 > ### Getting Connected
 
 #### 1.&#x00A0; Start DSG &#x00A0; > &#x00A0; Open a new or existing session  
@@ -98,13 +139,11 @@ This is currently where you can find shapefiles and images from the `lm4` databa
 
 &#x2003; &#x21B3; opens `Create Web URL Service` popup
 
-<br>
+> **&#x2003; 5.1&#x00A0; enter `Name` and `URL` &#x00A0; > &#x00A0; press `OK`**
 
-**&#x2003; 5.1&#x00A0; enter `Name` and `URL` &#x00A0; > &#x00A0; press `OK`**
+> **&#x2003; 5.2&#x00A0; select the new link in the `map services content` pane**
 
-**&#x2003; 5.2&#x00A0; select the new link in the `map services content` pane**
-
-**&#x2003; 5.3&#x00A0; `Add to Preference` &#x00A0; > &#x00A0; `Close`**
+> **&#x2003; 5.3&#x00A0; `Add to Preference` &#x00A0; > &#x00A0; `Close`**
 
 <br>
 
@@ -116,33 +155,6 @@ This is currently where you can find shapefiles and images from the `lm4` databa
 #### 6.&#x00A0; Select `OK` in `Preferences` window
 
 &#x2003; &#x2192; the new connection now appears in the `Available Data` pane of the `Add Data` window 
-
-<br>
-
-### Starter list of servers<br ><sub>&#x21B3;Right-click links to open or copy</sub>
-
-<table>
-<tr>
-  <td>Living Atlas: World Light Grey basemap</td>
-  <td><a href="https://ut-austin.maps.arcgis.com/home/item.html?id=ed712cb1db3e4bae9e85329040fb9a49">About page</a></td>
-  <td><a href="https://services.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer">Server URL</a></td>
-</tr>
-<tr>
-  <td>Living Atlas: World Imagery basemap</td>
-  <td><a href="https://ut-austin.maps.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9">About page</a></td>
-  <td><a href="https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer">Server URL</a></td>
-</tr>
-<tr>
-  <td>Living Atlas: World Topographic basemap</td>
-  <td><a href="https://ut-austin.maps.arcgis.com/home/item.html?id=7dc6cea0b1764a1f9af2e679f642f0f5">About page</a></td>
-  <td><a href="https://basemaps.arcgis.com/arcgis/rest/services/World_Basemap_v2/VectorTileServer">Server URL</a></td>
-</tr>
-<tr>
-  <td>USGS NAMSS web map service</td>
-  <td><a href="https://walrus.wr.usgs.gov/namss/web-services/">About page</a></td>
-  <td><a href="https://walrus.wr.usgs.gov/namss/wms?request=GetCapabilities&service=WMS&version=1.1.1">Server URL</a></td>
-</tr>
-</table>
 
 <br>
 
