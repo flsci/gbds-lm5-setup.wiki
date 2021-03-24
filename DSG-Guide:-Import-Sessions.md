@@ -1,8 +1,5 @@
 <!--Guide-2-DSG-Guide/Import-Existing-Sessions-->
 
-#### [ GBDS Landmark Update 2021 ] [ Guide-2 ]
-
-
 ## Import Existing lm4 Sessions
 
 
@@ -54,7 +51,7 @@
 
 <hr>
 
-[ Return to : [DSG Guide][dsg-guide] &#x00A0;&#x00B7;&#x00A0; [Home][home] ]
+[ Return to :&#x00A0; [DSG Guide][dsg-guide] &#x00A0;&#x2022;&#x00A0; [Home][home] ]
 
 ### &#x21B3; Next : [GIS Layers][gis-layers]
 
