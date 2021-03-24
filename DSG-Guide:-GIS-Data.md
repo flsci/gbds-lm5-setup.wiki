@@ -125,7 +125,7 @@
 
 <br>
 
-#### Sstarter list of servers<br ><sub>&#x21B3;Right-click links to open or copy</sub>
+#### Starter list of servers<br ><sub>&#x21B3;Right-click links to open or copy</sub>
 
 <table>
 <tr>
