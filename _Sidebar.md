@@ -9,7 +9,7 @@
     * [Landmark Account](./DSG-Guide%3A-Landmark-Account)
     * [Startup Windows](./DSG-Guide%3A-Startup-Windows)
     * [Import Sessions](./DSG-Guide%3A-Import-Sessions)
-    * [GIS Layers](./DSG-Guide%3A-GIS-Layers)
+    * [GIS Data](./DSG-Guide%3A-GIS-Data)
   * Appendix
     * [Linux rh7](./Appendix%3A-Linux-rh7)
     * [SSH Errors](./Appendix%3A-SSH-Errors)
