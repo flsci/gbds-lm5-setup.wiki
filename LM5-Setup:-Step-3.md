@@ -10,18 +10,18 @@
 
 #### 3.2&#x00A0; Use command : `which startow`
 
-> * The output should look like this : `/disk/landmark5/linux/ ...etc`
+> * The output should look like this : **`/disk/landmark5/linux/ ...etc`**
 
 ```bash
 # EXAMPLE OUTPUT #
 
-ig-895767.ig.utexas.edu 361% which startow
+ig-123456.ig.utexas.edu 361% which startow
 /disk/landmark5/linux/Openworks/bin/startow
-ig-895767.ig.utexas.edu 362%
+ig-123456.ig.utexas.edu 362%
 
 ```
 
-#### 3.2&#x00A0; Start OpenWorks:
+#### 3.2&#x00A0; Start OpenWorks:<br ><sub>&#x21B3; Omit `vglrun` if you're on campus / not connecting remotely</sub>
 
 ```bash
 vglrun startow
@@ -29,6 +29,8 @@ vglrun startow
 ```
 
 <img src="https://github.com/flsci/gbds-lm5-setup/blob/master/img/guide1/step3/verify-lm5-1.png" width="70%"/>
+
+<br>
 
 <table style="width:100%">
 <tr>
@@ -38,7 +40,8 @@ vglrun startow
 </table>
 
 <!-- ---------------------------------------------------------------------- -->
-<br><hr>
+<br>
+<hr>
 
 [LM5 Setup][lm5-setup] &#x00A0;&#x2022;&#x00A0; [Home][home]
 

@@ -6,7 +6,7 @@
 
 # DecisionSpace 10ep4 Guide
 
-This guide is `part-2` in the process for **`GBDS staff`** to update their Linux user accounts to Landmark DSG 10ep4 and start using the new software.
+This guide is **`part-2`** in the process for **`GBDS staff`** to update their Linux user accounts to Landmark DSG 10ep4 and start using the new software.
 
 
 ### Reminder:

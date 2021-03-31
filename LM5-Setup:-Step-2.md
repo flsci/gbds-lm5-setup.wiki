@@ -12,11 +12,15 @@ ssh <your-user-name>@ig-<computer-name>.ig.utexas.edu
 
 ```
 
+<br>
+
 #### 2.2&#x00A0; Enter your unix account password (not eid pw)
 
 > * The password field stays blank when you type
-> * Press `enter` when done
+> * Press **`enter`** when done
 > * Sometimes takes 20–30 sec to process after password-entry
+
+<br>
 
 #### 2.3&#x00A0; List your acitve `vncserver` sessions:
 
@@ -36,6 +40,8 @@ X DISPLAY #  PROCESS ID
 
 ```
 
+<br>
+
 #### 2.4&#x00A0; Kill `vncserver` sessions:
 
 > * Repeat as needed to kill all sessions
@@ -46,6 +52,8 @@ X DISPLAY #  PROCESS ID
 vncserver -kill :<display-number>
 
 ```
+
+<br>
 
 #### 2.5&#x00A0; Close UTIG server connection : `press ctrl d`
 
@@ -61,7 +69,7 @@ Connection to ig-123456.ig.utexas.edu closed.
 ➜  ~
 
 ```
-
+<!--
 <blockquote>
 <details><summary><b>&#xFF0A;video : Watch steps 2.0–2.5</b></summary>
 
@@ -69,7 +77,7 @@ Connection to ig-123456.ig.utexas.edu closed.
 
 </details>
 </blockquote>
-
+-->
 <br>
 
 #### 2.6&#x00A0; Open new terminal window & Connect to UTIG server:
@@ -88,10 +96,11 @@ vncserver
 
 #### 2.8&#x00A0; Close UTIG server connection : `press ctrl d`
 
-> * Or type `logout` and press `enter`
-> * Then type `exit` to close the terminal window
+> * Or type **`logout`** and press **`enter`**
+> * Then type **`exit`** to close the terminal window
 > * Quit the terminal application
 
+<!--
 <blockquote>
 <details><summary><b>&#xFF0A;video : Watch steps 2.6–2.8</b></summary>
 
@@ -99,9 +108,11 @@ vncserver
 
 </details>
 </blockquote>
+-->
 
 <!-- ---------------------------------------------------------------------- -->
-<br><hr>
+<br>
+<hr>
 
 [LM5 Setup][lm5-setup] &#x00A0;&#x2022;&#x00A0; [Home][home]
 
