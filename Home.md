@@ -8,11 +8,17 @@ The pages are interactive, so links, images, and gifs are clickable. Note that s
 
 Please read the **`Guide-1`** instructions before starting the update process.
 
+<h2></h2>
 
-### Navigation<br ><sup>&#x21B3; see sidebar right-of-page for main navigation</sup>
+### Navigation<br ><sub>[ see sidebar right-of-page for main navigation ]</sub>
 
-> #### &#x00A0;&#x25B8; [Guide-1 : LM5 Setup](https://github.com/flsci/gbds-lm5-setup/wiki/LM5-Setup)<br >&#x00A0;&#x25B8; [Guide-2 : DSG Guide](https://github.com/flsci/gbds-lm5-setup/wiki/DSG-Guide)<br >&#x00A0;&#x25B8; Appendix
+> #### [Guide-1 : LM5 Setup][guide-1]<br >[Guide-2 : DSG Guide][guide-2]<br >[Appendix][appendix]
 
+[guide-1]: https://github.com/flsci/gbds-lm5-setup/wiki/LM5-Setup
+[guide-2]: https://github.com/flsci/gbds-lm5-setup/wiki/DSG-Guide
+[appendix]: https://github.com/flsci/gbds-lm5-setup/wiki/Appendix
+
+<h2></h2>
 
 ### Reminder
 > #### &#x2217;&#x2217;&#x2217; Don't start `Guide-2` until `Guide-1` is complete –and– `LM5` is verified
