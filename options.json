@@ -18,8 +18,7 @@
       "DSG-Guide:-Import-Sessions.md",
       "DSG-Guide:-GIS-Data.md",
       "Appendix.md",
-      "Appendix:-SSH.md",
-      "Appendix:-SSH:-Remote-Host-ID-Changed.md"
+      "Appendix-SSH:-Remote-Host-ID-Changed.md"
     ]
   },
   "separator": ":",
