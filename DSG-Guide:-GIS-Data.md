@@ -61,7 +61,7 @@
 <a name="file-systems"></a>
 > ## File Systems
 >
-> This is currently where you can find shapefiles and images from the `lm4` database.
+> This is currently where you can find shapefiles and images from the **`lm4`** database.
 
 <!-- ---------------------------------------------------------------------- -->
 <br>
@@ -137,7 +137,7 @@
 
 #### 3.&#x00A0; Click the `Add Data Sources...` button in the lower left corner of the `Add Data` window
 
-&#x2002;&#x2003;&#x2192; opens `Preferences` window<br>
+&#x2002;&#x2003;&#x2192; opens **`Preferences`** window<br>
 
 #### 4.&#x00A0; Select `GIS Servers` in left panel &#x00A0; > &#x00A0; `Add Services`
 
@@ -147,7 +147,7 @@
 
 #### 5.&#x00A0; Select tab in `Web URL Services` popup &#x00A0; > &#x00A0; `New`
 
-&#x2003; &#x21B3; opens `Create Web URL Service` popup
+&#x2003; &#x21B3; opens **`Create Web URL Service`** popup
 
 <table style="width:100%">
 <tr>
@@ -168,7 +168,7 @@
 
 #### 6.&#x00A0; Select `OK` in `Preferences` window
 
-&#x2003; &#x2192; the new connection now appears in the `Available Data` pane of the `Add Data` window 
+&#x2003; &#x2192; the new connection now appears in the **`Available Data`** pane of the **`Add Data`** window 
 
 <!-- ---------------------------------------------------------------------- -->
 <br>

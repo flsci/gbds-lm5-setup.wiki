@@ -6,10 +6,12 @@
 #### 2.0&#x00A0; Open `Terminal` or `Command-Prompt` from your home computer
 
 #### 2.1&#x00A0; Connect to the UTIG remote server using `ssh`:
+
+> * where **`ig-host`** is the computer name
+> * and **`user-name`** is your unix account username (not eid)
  
 ```bash
-ssh <your-user-name>@ig-<computer-name>.ig.utexas.edu
-
+ssh <user-name>@<ig-host>.ig.utexas.edu
 ```
 
 <br>
@@ -50,15 +52,14 @@ X DISPLAY #  PROCESS ID
 
 ```bash
 vncserver -kill :<display-number>
-
 ```
 
 <br>
 
 #### 2.5&#x00A0; Close UTIG server connection : `press ctrl d`
 
-> * Or type `logout` and press `enter`
-> * Then type `exit` to close the terminal session
+> * Or type **`logout`** and press **`enter`**
+> * Then type **`exit`** to close the terminal session
 > * Open a fresh terminal window for later
 
 ```bash
@@ -82,8 +83,11 @@ Connection to ig-123456.ig.utexas.edu closed.
 
 #### 2.6&#x00A0; Open new terminal window & Connect to UTIG server:
 
+> * where **`ig-host`** is the computer name
+> * and **`user-name`** is your unix account username (not eid)
+
 ```bash
-ssh <your-user-name>@ig-<computer-name>.ig.utexas.edu
+ssh <user-name>@<ig-host>.ig.utexas.edu
 
 ```
 

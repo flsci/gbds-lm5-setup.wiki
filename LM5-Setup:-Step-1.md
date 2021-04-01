@@ -3,7 +3,7 @@
 # step-1:&#x00A0; Set LM5 in your `.cshrc` file
 
 > ### Reminder:
-> &#x2217;&#x2217;&#x2217; Don't do `Step-1` alone<br>
+> &#x2217;&#x2217;&#x2217; Don't do **`Step-1`** alone<br>
 > &emsp;&#x2192; To avoid data-loss, all GBDS users need to complete this step at the same time
 
 
@@ -44,9 +44,8 @@
 
 #### 1.5&#x00A0; Edit `.cshrc` as follows:
 
-> * change <code>&#x2003; set LANDMARK4</code> to <code># set LANDMARK4</code>
-> * change <code># set LANDMARK5</code> to <code>&#x2003; set LANDMARK5</code>
-
+> * change <b><code>&#x2003; set LANDMARK4</code></b> to <b><code># set LANDMARK4</code></b>
+> * change <b><code># set LANDMARK5</code></b> to <b><code>&#x2003; set LANDMARK5</code></b>
 
 <table style="width:100%">
 <tr>
@@ -66,7 +65,8 @@
 #### 1.7&#x00A0; Quit TurboVNC or other VNC viewer
 
 <!-- ---------------------------------------------------------------------- -->
-<br><hr>
+<br>
+<hr>
 
 [LM5 Setup][lm5-setup] &#x00A0;&#x2022;&#x00A0; [Home][home]
 
