@@ -17,8 +17,9 @@
       "DSG-Guide:-Startup-Windows.md",
       "DSG-Guide:-Import-Sessions.md",
       "DSG-Guide:-GIS-Data.md",
-      "Appendix:-Linux-rh7.md",
-      "Appendix:-SSH-Errors.md"
+      "Appendix.md",
+      "Appendix:-SSH.md",
+      "Appendix:-SSH:-Remote-Host-ID-Changed.md"
     ]
   },
   "separator": ":",
