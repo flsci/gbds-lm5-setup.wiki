@@ -1,14 +1,24 @@
-<a name="ssh-keygen"></a>
-> ## Warning: Remote Host ID Changed
->
-> #### You may get this error the 1st time you **`ssh`** to the UTIG server after your remote computer gets updated to **`linux rh7`**:
+<!--Appendix/SSH/Warning-Remote-Host-ID-Changed-->
 
-<img src="https://github.com/flsci/gbds-lm5-setup/blob/master/img/ssh-keys-error.png" width="60%"/>
+### [ Appendix ] &#x00A0; [ SSH &#x00B7; Secure Shell protocol ]
 
 <br>
 
+## Warning: Remote Host ID Changed
 
-### 1. To fix, run `ssh-keygen` in your shell:
+<br>
+
+> ### You may get this error the 1st time you **`ssh`** to the UTIG server after your remote computer gets updated to **`linux rh7`**:
+
+<img src="https://github.com/flsci/gbds-lm5-setup/blob/master/img/ssh-keys-error.png" width="70%"/>
+
+<br>
+
+## Fix : Replace RSA Keys
+
+<br>
+
+### 1. Run `ssh-keygen` in your shell:
 
 > * Use with option **`-R`** to remove all keys for a given host from the local **`known_hosts`** file
 > * A new key will auto-generate next time you connect via **`ssh`**

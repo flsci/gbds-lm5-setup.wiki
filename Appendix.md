@@ -10,15 +10,11 @@
 
 <br>
 
-> #### CONTENTS
-
-<!--
 #### [Linux rh7][rh7]
 
-<br>-->
-
-#### [SSH &#x00B7; Secure Shell protocol][ssh]
-* [Getting Started][ssh-start]
+#### [SSH &#x00B7; Secure Shell protocol][ssh-start]
+* [Remote Connections][ssh-remote]
+* [Changing Ports][ssh-ports]
 * [Warning: Remote Host ID Changed][ssh-host-id]
 
 <br>
@@ -28,8 +24,9 @@
 
 [home]: https://github.com/flsci/gbds-lm5-setup/wiki
 [rh7]: https://github.com/flsci/gbds-lm5-setup/wiki/Appendix:-Landmark-Account
-[ssh]: https://github.com/flsci/gbds-lm5-setup/wiki/Appendix:-SSH
-[ssh-start]: https://github.com/flsci/gbds-lm5-setup/wiki/Appendix:-SSH
-[ssh-host-id]: https://github.com/flsci/gbds-lm5-setup/wiki/Appendix:-SSH
+[ssh-start]: https://github.com/flsci/gbds-lm5-setup/wiki/Appendix-SSH%3A-Getting-Started
+[ssh-remote]: https://github.com/flsci/gbds-lm5-setup/wiki/Appendix-SSH%3A-Remote-Connections
+[ssh-ports]: https://github.com/flsci/gbds-lm5-setup/wiki/Appendix-SSH%3A-Change-Ports
+[ssh-host-id]: https://github.com/flsci/gbds-lm5-setup/wiki/Appendix-SSH%3A-Remote-Host-ID-Changed
 
 <br>
